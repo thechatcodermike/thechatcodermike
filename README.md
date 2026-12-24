@@ -33,9 +33,9 @@ flowchart LR
 |---|---|---|
 | [**Forex Trading CRM**](https://michaelsurpin.com/work/crm-trading) | Broker admin and client portal: departments, KYC, live trading, WhatsApp and brand setup | Multi-account roles (Clients, Admins, Owners, Operators); 85% fewer lead-exposure cases |
 | [**SkyRulex**](https://michaelsurpin.com/work/skyrulex) | AI travel compliance: is my medicine allowed where I'm flying? | 486 travelers in 3 months; 94% lower AI costs; checked against official government datasets |
-| [**SHAR Architecture Studio**](https://michaelsurpin.com/work/shahr) | Bilingual studio website with a custom CMS | Built-in meeting booking |
+| **WorkerTrace** | Captures how skilled professionals actually do their work, so AI can learn from it | Offline-first field app electricians record jobs with; video saved on the phone every 2 seconds, resumable uploads, Hebrew and English |
 | **ChatCoder** | Generative AI app builder (co-founder) | Led 6 developers; MVP on the OpenAI API with code generation and self-debugging |
-| **AIBookingAgent** | Voice seller agent | Twilio + real-time conversational AI that calls leads with offers |
+| [**AICaller**](https://aicall.michaelsurpin.com/dashboard) | AI voice agent that calls leads for sales teams | Twilio + real-time conversational AI; reps only talk to leads who want to talk; Hebrew and English dashboard |
 
 ➡️ More case studies at **[michaelsurpin.com/work](https://michaelsurpin.com/work)**
 
