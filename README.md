@@ -1,28 +1,86 @@
-# Michael Surpin
+<div align="center">
 
-**Deployment-focused AI builder** | Python, LLM agents & integrations | Co-founder of ChatCoder
+# Hi, I'm Michael Surpin 👋
 
-I work with customers to understand how their operations run, turn business problems into use cases, requirements and deployment plans, and stay with the rollout through adoption. I also build: I have shipped AI products myself, so I am comfortable with architectures, APIs, integrations and data flows.
+<a href="https://michaelsurpin.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=008CFF&center=true&vCenter=true&width=720&lines=Deployment-focused+AI+builder;Every+company+hits+a+maze.+I+find+the+way+through.;From+first+POC+to+a+system+people+use+daily;Python+%C2%B7+LLM+agents+%C2%B7+APIs+%26+integrations" alt="Typing intro" />
+</a>
 
-## What I've built
+[![Website](https://img.shields.io/badge/Portfolio-michaelsurpin.com-008CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://michaelsurpin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Michael_Surpin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-surpin-603068283/)
+[![Email](https://img.shields.io/badge/Email-surpinmichael%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surpinmichael@gmail.com)
 
-- **ChatCoder** (Co-founder): a generative AI app builder. Led 6 developers, coded the Python backend with a JavaScript frontend, and shipped an MVP on the OpenAI API for decision-making, code generation, self-debugging and hosting.
-- **SkyRulex**: an AI travel compliance tool used by 486 travelers within 3 months. Cut AI costs by 94% without losing accuracy, by cross-referencing online sources with official government datasets.
-- **AIBookingAgent**: a seller agent that combines Twilio's API with real-time conversational AI, context and rules to call leads with offers.
+</div>
 
-## Delivery experience
+---
 
-- **Technical Project Manager, myWest**: led delivery of a fintech CRM with two development teams, from customer discovery and PRDs to rollout and migration off the legacy system. Cut lead-exposure cases by 85% by redesigning per-role data visibility, and automated manual workflows with Python and event-driven processes.
-- **Project Manager, Home Front Command (IDF)**: ran concurrent public-sector projects, the largest with a NIS 1.2M budget.
+### 🧭 About me
 
-## Toolbox
+Half translator, half builder. I work with customers to understand how their operations really run, turn business problems into use cases, requirements and deployment plans, and stay with the rollout through adoption. I've also shipped AI products myself, so I'm comfortable with architectures, APIs, integrations and data flows.
 
-Python · JavaScript · OpenAI APIs · LLM agents & automation · APIs & integrations · MongoDB · Postman · Jira · monday.com
+### 🔁 How I work
 
-## Education
+```mermaid
+flowchart LR
+    A["🧩 The problem<br/>discovery with the customer"] --> B["🗺️ The path<br/>use cases, PRD, POC"]
+    B --> C["🚀 The outcome<br/>deployed, adopted, measured"]
+    C -. feedback .-> A
+```
 
-B.Sc. Mathematics & Computer Science, and B.Sc. Civil Engineering, Ariel University
+### 🛠️ Portfolio
 
-## Contact
+| Project | What it is | Highlights |
+|---|---|---|
+| [**Forex Trading CRM**](https://michaelsurpin.com/work/crm-trading) | Broker admin and client portal: departments, KYC, live trading, WhatsApp and brand setup | Multi-account roles (Clients, Admins, Owners, Operators); 85% fewer lead-exposure cases |
+| [**SkyRulex**](https://michaelsurpin.com/work/skyrulex) | AI travel compliance: is my medicine allowed where I'm flying? | 486 travelers in 3 months; 94% lower AI costs; checked against official government datasets |
+| [**SHAR Architecture Studio**](https://michaelsurpin.com/work/shahr) | Bilingual studio website with a custom CMS | Built-in meeting booking |
+| **ChatCoder** | Generative AI app builder (co-founder) | Led 6 developers; MVP on the OpenAI API with code generation and self-debugging |
+| **AIBookingAgent** | Voice seller agent | Twilio + real-time conversational AI that calls leads with offers |
 
-[michaelsurpin.com](https://michaelsurpin.com) · [LinkedIn](https://www.linkedin.com/in/michael-surpin-603068283/) · surpinmichael@gmail.com
+➡️ More case studies at **[michaelsurpin.com/work](https://michaelsurpin.com/work)**
+
+<details>
+<summary><b>💼 Delivery experience (click to expand)</b></summary>
+
+- **Technical Project Manager, myWest** (fintech): led delivery with two development teams, from customer discovery and PRDs to rollout and migration off the legacy system; automated manual workflows with Python and event-driven processes.
+- **Co-Founder, ChatCoder**: planned, coded and tested a Python backend with a JavaScript frontend; presented the MVP to investors.
+- **Project Manager, Home Front Command (IDF)**: ran concurrent public-sector projects, the largest with a NIS 1.2M budget; tenders and contractor management.
+
+</details>
+
+### 🧰 Toolbox
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![monday.com](https://img.shields.io/badge/monday.com-FF3D57?style=flat-square&logoColor=white)
+
+### 📈 Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=thechatcodermike&theme=github-dark-blue&hide_border=true" alt="GitHub streak stats" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thechatcodermike/thechatcodermike/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thechatcodermike/thechatcodermike/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/thechatcodermike/thechatcodermike/output/github-snake.svg" />
+</picture>
+
+<sub>Most of my work is in private organisation repos, so the graph includes private contributions.</sub>
+
+</div>
+
+### 🎓 Education
+
+B.Sc. Mathematics & Computer Science · B.Sc. Civil Engineering, Ariel University
+
+<div align="center">
+
+**Stuck in a maze worth solving?** [Let's talk](https://michaelsurpin.com/contact) 🚀
+
+</div>
